@@ -1,4 +1,4 @@
-# 
+# Código aberto GitMind baixador. Baixe e instale com interface gráfica e baixo uso de recursos — rápido, seguro e fácil de usar.
 
 
 
